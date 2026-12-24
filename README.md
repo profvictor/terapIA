@@ -1,3 +1,5 @@
+# 🏆 Ganhador do 3º Lugar no Concurso Nacional Alura & Google 
+
 # 🌟 TerapIA - Sua Assistente Emocional Inteligente
 
 
